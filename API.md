@@ -10,6 +10,11 @@ Get admin set by code
 > DdrAux::Client.admin_set(code: "dc")
  => {"id"=>2, "code"=>"dc", "title"=>"Digital Collections", "created_at"=>"2015-09-15T16:16:06.096Z", "updated_at"=>"2015-09-15T16:16:06.096Z"} 
 ```
+Get admin set by ID
+```
+> DdrAux::Client.admin_set(1)
+ => #<DdrAux::Client::AdminSet code="dc" created_at=2015-09-16 00:56:34 UTC id=1 title="Digital Collections" updated_at=2015-09-16 00:56:34 UTC>
+```
 
 ### Licenses
 
