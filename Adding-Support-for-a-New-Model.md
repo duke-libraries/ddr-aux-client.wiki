@@ -29,6 +29,8 @@ module DdrAux
     autoload :License, "ddr_aux/client/license"
   end
 end
+```
 
 ### Adding Convenience Methods to the Client API
 
+Don't do this -- I'm think seriously about deprecating and removing `DdrAux::Client::Api`.
