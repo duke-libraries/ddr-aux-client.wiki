@@ -18,6 +18,8 @@ module DdrAux::Client
 end
 ```
 
+### Autoloading the Model
+
 Add an `autoload` statement to `lib/ddr_aux/client.rb`
 
 ```ruby
@@ -27,3 +29,6 @@ module DdrAux
     autoload :License, "ddr_aux/client/license"
   end
 end
+
+### Adding Convenience Methods to the Client API
+
